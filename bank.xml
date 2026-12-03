@@ -124,5 +124,37 @@ I can sketch a function using information from the first and second derivates as
 I can find the absolute values on a closed interval and use this within applied optimization problems
             </description>
         </outcome>
+                <outcome>
+             <title> Integrals, Antidifferentiation, and IVP's </title>
+            <slug>SLO-16</slug>
+            <path>outcomes/SLO-16</path>
+            <description>
+I can find the indefinite integral using the power rule and other basic rules of integration as well as solve initial value problems
+            </description>
+        </outcome>
+         <outcome>
+             <title> Substitution Method</title>
+            <slug>SLO-17</slug>
+            <path>outcomes/SLO-17</path>
+            <description>
+I can find the indefinite integral or antiderivative using the substitution method
+            </description>
+        </outcome>
+         <outcome>
+             <title> Approximating Definite Integrals</title>
+            <slug>SLO-18</slug>
+            <path>outcomes/SLO-18</path>
+            <description>
+I can approximate definite integrals using Riemann sums
+            </description>
+        </outcome>
+        <outcome>
+             <title> THE FTC and Definite Integrals</title>
+            <slug>SLO-19</slug>
+            <path>outcomes/SLO-19</path>
+            <description>
+I can compute definite integrals using the Fundamental Theorem of Calculus
+            </description>
+        </outcome>
     </outcomes>
 </bank>

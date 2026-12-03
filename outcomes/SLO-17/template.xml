@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<knowl mode="exercise" xmlns="https://spatext.clontz.org" version="0.2">
+    <knowl>
+        <content>
+            <p>
+                Explain and demonstrate how to find the anti-derivative of <m>\renewcommand{\log}{\ln} f(x)={{dfdx}}</m>.
+            </p>
+        </content>
+        <outtro>
+            <p>
+                <m>\renewcommand{\log}{\ln}
+                \displaystyle \int {{dfdx}} dx={{f}}+C.</m>
+            </p>
+        </outtro>
+    </knowl>
+    <knowl>
+        <content>
+            <p>
+                Explain and demonstrate how to find the following  integral:
+                <me>
+                    \renewcommand{\log}{\ln} \int {{g}} dx.
+                </me>
+            </p>
+        </content>
+        <outtro>
+            <p>
+                <m>\renewcommand{\log}{\ln} \displaystyle \int {{g}} dx = {{defint}}+C.</m>
+            </p>
+        </outtro>
+    </knowl>
+</knowl>
